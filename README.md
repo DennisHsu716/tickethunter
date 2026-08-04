@@ -1,11 +1,3 @@
-# Tickets Hunter 搶票機器人（執行檔版）
-
-本專案為 [bouob/tickets_hunter](https://github.com/bouob/tickets_hunter) 的執行檔打包版本，僅供個人合法使用。
-
-> ⚠️ 僅支援 **Windows**。本軟體僅供個人使用，禁止商業黃牛、批量搶票或違反票務平台使用條款的行為，使用造成的後果由使用者自行承擔。
-
----
-
 ## 🚀 快速開始
 
 1. **下載**：點擊本頁面右上角 `Code` → `Download ZIP`，或直接抓取 [Releases](../../releases) 中的壓縮檔
